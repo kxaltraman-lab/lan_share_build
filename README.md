@@ -1,5 +1,12 @@
 # lan_share_build
 
+#### Introduction
+Installation packages for the Windows and Android versions of Kongju Share App.
+
+#### Instructions
+For Android devices: Download lan_share.apk.
+For Windows: Download lan_share.exe.zip, extract the archive, then run the EXE file.
+
 #### 介绍
 孔巨快传APP的Windows、安卓版安装包。
 
